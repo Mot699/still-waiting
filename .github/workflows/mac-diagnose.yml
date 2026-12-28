@@ -1,0 +1,40 @@
+name: Find out why the Mac run stops
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  mac:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: macos-latest, version: 153.9.0esr, headless: "0"}
+          - {os: macos-latest, version: 153.9.0esr, headless: "1"}
+          - {os: macos-14, version: "162.0", headless: "0"}
+          - {os: macos-14, version: "162.0", headless: "1"}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    env:
+      BASE: https://archive.mozilla.org/pub/thunderbird/releases/${{ matrix.version }}
+      V: ${{ matrix.version }}
+      HEADLESS: ${{ matrix.headless }}
+      DIAG_DIR: diag
+      STILL_WAITING_CODE: ${{ secrets.STILL_WAITING_CODE }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install marionette_driver
+      - run: mkdir -p build && zip -qr build/addon.xpi manifest.json LICENSE icons src _locales
+      - run: |
+          curl -fsSL -o tb.dmg "$BASE/mac/en-US/Thunderbird%20$V.dmg"
+          hdiutil attach -nobrowse -mountpoint /tmp/tbmnt tb.dmg > /dev/null
+          cp -R /tmp/tbmnt/Thunderbird.app /tmp/
+          python test/app.py /tmp/Thunderbird.app/Contents/MacOS/thunderbird build/addon.xpi
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diag-${{ matrix.version }}-${{ matrix.headless }}
+          path: diag
+          if-no-files-found: ignore
