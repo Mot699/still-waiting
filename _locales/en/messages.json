@@ -1,0 +1,224 @@
+{
+ "name": {
+  "message": "Still Waiting"
+ },
+ "description": {
+  "message": "Shows which of your sent mails nobody answered, and whose mail you forgot to answer. Works on mail you already have. Everything stays on your computer."
+ },
+ "open": {
+  "message": "Show unanswered mail"
+ },
+ "tabWaiting": {
+  "message": "Waiting for them"
+ },
+ "tabOwed": {
+  "message": "They wait for you"
+ },
+ "olderThan": {
+  "message": "Silent for at least"
+ },
+ "lookBack": {
+  "message": "Look back"
+ },
+ "oneDay": {
+  "message": "1 day"
+ },
+ "nDays": {
+  "message": "$1 days"
+ },
+ "d30": {
+  "message": "30 days"
+ },
+ "d90": {
+  "message": "90 days"
+ },
+ "d365": {
+  "message": "1 year"
+ },
+ "search": {
+  "message": "Name or subject"
+ },
+ "refresh": {
+  "message": "Refresh"
+ },
+ "selectAll": {
+  "message": "Select all"
+ },
+ "nPicked": {
+  "message": "$1 selected"
+ },
+ "makeDrafts": {
+  "message": "Save reminders as drafts"
+ },
+ "exportCsv": {
+  "message": "Export list (CSV)"
+ },
+ "editText": {
+  "message": "Edit reminder text"
+ },
+ "reading": {
+  "message": "Reading mail headers… $1"
+ },
+ "noAccount": {
+  "message": "Set up a mail account in Thunderbird first, then press Refresh."
+ },
+ "failed": {
+  "message": "Your mail could not be read: $1. Press Refresh to try again."
+ },
+ "hintWaiting": {
+  "message": "Mails you sent where no reply with the same subject came back. An out-of-office reply does not count as an answer."
+ },
+ "hintOwed": {
+  "message": "Mails sent directly to you, by people you have written to before, that you have not answered."
+ },
+ "allClear": {
+  "message": "Nothing open here. You can choose fewer days above."
+ },
+ "noMatch": {
+  "message": "No open mail matches your search."
+ },
+ "olderOne": {
+  "message": "1 more open mail is between 30 days and a year old. Pro shows it, saves reminders for many mails at once and exports the list."
+ },
+ "olderMany": {
+  "message": "$1 more open mails are between 30 days and a year old. Pro shows them, saves reminders for many mails at once and exports the list."
+ },
+ "getPro": {
+  "message": "Get Pro, $$9 once"
+ },
+ "showHidden": {
+  "message": "Show $1 hidden again"
+ },
+ "noSubject": {
+  "message": "(no subject)"
+ },
+ "day": {
+  "message": "day"
+ },
+ "days": {
+  "message": "days"
+ },
+ "sentOn": {
+  "message": "$1"
+ },
+ "nTimes": {
+  "message": "you wrote $1 times"
+ },
+ "away": {
+  "message": "out-of-office reply on $1"
+ },
+ "heard": {
+  "message": "wrote to you on $1 about “$2”"
+ },
+ "wrote": {
+  "message": "you wrote on $1 about “$2”"
+ },
+ "nudge": {
+  "message": "Remind"
+ },
+ "reply": {
+  "message": "Reply"
+ },
+ "later": {
+  "message": "In a week"
+ },
+ "laterTip": {
+  "message": "Hide for 7 days"
+ },
+ "done": {
+  "message": "Done"
+ },
+ "doneTip": {
+  "message": "No answer needed, hide it"
+ },
+ "laterToast": {
+  "message": "Hidden for 7 days"
+ },
+ "doneToast": {
+  "message": "Hidden"
+ },
+ "gone": {
+  "message": "This mail was moved or deleted. Press Refresh."
+ },
+ "nudgeText": {
+  "message": "Hello {name},\n\ndid you have a chance to look at my mail of {date}?\n\nThank you"
+ },
+ "proTitle": {
+  "message": "This is part of Pro"
+ },
+ "proText": {
+  "message": "Pro looks back a full year, saves reminders for many mails at once, lets you write your own reminder text and exports the list. One payment of $$9, no subscription. The shop opens in your browser."
+ },
+ "editTitle": {
+  "message": "Reminder text"
+ },
+ "editHelp": {
+  "message": "{name} becomes the first name, {date} the date of your mail, {subject} its subject."
+ },
+ "save": {
+  "message": "Save"
+ },
+ "cancel": {
+  "message": "Cancel"
+ },
+ "cDays": {
+  "message": "Days"
+ },
+ "cDate": {
+  "message": "Date"
+ },
+ "cPeople": {
+  "message": "People"
+ },
+ "cSubject": {
+  "message": "Subject"
+ },
+ "cQuestion": {
+  "message": "Question"
+ },
+ "draftsTitle": {
+  "message": "Save $1 reminders as drafts?"
+ },
+ "draftsText": {
+  "message": "Windows will open and close for a moment. Nothing is sent. You check and send each draft yourself."
+ },
+ "drafting": {
+  "message": "Saving draft $1 of $2"
+ },
+ "draftsDone": {
+  "message": "$1 drafts saved"
+ },
+ "draftsSome": {
+  "message": "$1 of $2 drafts saved. The others are still selected."
+ },
+ "haveCode": {
+  "message": "I have a Pro code"
+ },
+ "codeTitle": {
+  "message": "Unlock Pro"
+ },
+ "codeText": {
+  "message": "Paste the code from your download. The whole text of the file works too. Lost it? Your receipt from itch.io links to the file, and itch.io can send that mail again."
+ },
+ "unlock": {
+  "message": "Unlock"
+ },
+ "codeWrong": {
+  "message": "This code is not right. Copy it again from the file."
+ },
+ "codeOk": {
+  "message": "Pro is unlocked. Thank you."
+ },
+ "noSent": {
+  "message": "No sent mail found for $1. Open its Sent folder once so that Thunderbird loads it, then press Refresh here."
+ },
+ "openSent": {
+  "message": "Open Sent folder"
+ },
+ "onlyQ": {
+  "message": "Only mails with a question"
+ },
+ "privacy": {
+  "message": "Still Waiting has no server and never sends mail by itself."
+ }
+}

@@ -1,0 +1,38 @@
+name: Real Thunderbird on Windows and Mac
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  app:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+        version: [153.9.0esr, "162.0"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    env:
+      BASE: https://archive.mozilla.org/pub/thunderbird/releases/${{ matrix.version }}
+      V: ${{ matrix.version }}
+      STILL_WAITING_CODE: ${{ secrets.STILL_WAITING_CODE }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install marionette_driver
+      - run: python -c "import shutil,os; os.makedirs('build/x'); [shutil.copytree(d,'build/x/'+d) for d in ('icons','src','_locales')]; [shutil.copy(f,'build/x') for f in ('manifest.json','LICENSE')]; shutil.make_archive('build/addon','zip','build/x'); os.rename('build/addon.zip','build/addon.xpi')"
+      - if: runner.os == 'Windows'
+        run: |
+          curl -fsSL -o tb.exe "$BASE/win64/en-US/Thunderbird%20Setup%20$V.exe"
+          7z x -y -otb tb.exe > /dev/null
+          python test/app.py tb/core/thunderbird.exe build/addon.xpi
+      - if: runner.os == 'macOS'
+        run: |
+          curl -fsSL -o tb.dmg "$BASE/mac/en-US/Thunderbird%20$V.dmg"
+          hdiutil attach -nobrowse -mountpoint /tmp/tbmnt tb.dmg > /dev/null
+          cp -R /tmp/tbmnt/Thunderbird.app /tmp/
+          python test/app.py /tmp/Thunderbird.app/Contents/MacOS/thunderbird build/addon.xpi

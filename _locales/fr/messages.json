@@ -1,0 +1,224 @@
+{
+ "name": {
+  "message": "Still Waiting"
+ },
+ "description": {
+  "message": "Montre vos mails envoyés restés sans réponse, et à qui vous n’avez pas répondu. Marche aussi pour les mails déjà présents. Tout reste sur votre ordinateur."
+ },
+ "open": {
+  "message": "Afficher les mails sans réponse"
+ },
+ "tabWaiting": {
+  "message": "J’attends"
+ },
+ "tabOwed": {
+  "message": "On m’attend"
+ },
+ "olderThan": {
+  "message": "Sans réponse depuis"
+ },
+ "lookBack": {
+  "message": "Période"
+ },
+ "oneDay": {
+  "message": "1 jour"
+ },
+ "nDays": {
+  "message": "$1 jours"
+ },
+ "d30": {
+  "message": "30 jours"
+ },
+ "d90": {
+  "message": "90 jours"
+ },
+ "d365": {
+  "message": "1 an"
+ },
+ "search": {
+  "message": "Nom ou objet"
+ },
+ "refresh": {
+  "message": "Actualiser"
+ },
+ "selectAll": {
+  "message": "Tout sélectionner"
+ },
+ "nPicked": {
+  "message": "$1 sélectionnés"
+ },
+ "makeDrafts": {
+  "message": "Enregistrer des relances en brouillon"
+ },
+ "exportCsv": {
+  "message": "Exporter la liste (CSV)"
+ },
+ "editText": {
+  "message": "Modifier le texte de relance"
+ },
+ "reading": {
+  "message": "Lecture des en-têtes… $1"
+ },
+ "noAccount": {
+  "message": "Configurez d’abord un compte dans Thunderbird, puis cliquez sur Actualiser."
+ },
+ "failed": {
+  "message": "Lecture impossible : $1. Cliquez sur Actualiser pour réessayer."
+ },
+ "hintWaiting": {
+  "message": "Mails envoyés sans réponse portant le même objet. Une réponse d’absence ne compte pas."
+ },
+ "hintOwed": {
+  "message": "Mails qui vous sont adressés par des personnes à qui vous avez déjà écrit, sans réponse de votre part."
+ },
+ "allClear": {
+  "message": "Rien en attente. Vous pouvez choisir moins de jours ci-dessus."
+ },
+ "noMatch": {
+  "message": "Aucun mail en attente ne correspond."
+ },
+ "olderOne": {
+  "message": "1 autre mail en attente date de 30 jours à un an. Pro l’affiche, prépare plusieurs relances à la fois et exporte la liste."
+ },
+ "olderMany": {
+  "message": "$1 autres mails en attente datent de 30 jours à un an. Pro les affiche, prépare plusieurs relances à la fois et exporte la liste."
+ },
+ "getPro": {
+  "message": "Obtenir Pro, 9 $$ une fois"
+ },
+ "showHidden": {
+  "message": "Réafficher $1 masqués"
+ },
+ "noSubject": {
+  "message": "(sans objet)"
+ },
+ "day": {
+  "message": "jour"
+ },
+ "days": {
+  "message": "jours"
+ },
+ "sentOn": {
+  "message": "$1"
+ },
+ "nTimes": {
+  "message": "écrit $1 fois"
+ },
+ "away": {
+  "message": "réponse d’absence le $1"
+ },
+ "heard": {
+  "message": "vous a écrit le $1 : « $2 »"
+ },
+ "wrote": {
+  "message": "vous avez écrit le $1 : « $2 »"
+ },
+ "nudge": {
+  "message": "Relancer"
+ },
+ "reply": {
+  "message": "Répondre"
+ },
+ "later": {
+  "message": "Dans 1 semaine"
+ },
+ "laterTip": {
+  "message": "Masquer 7 jours"
+ },
+ "done": {
+  "message": "Terminé"
+ },
+ "doneTip": {
+  "message": "Pas de réponse attendue, masquer"
+ },
+ "laterToast": {
+  "message": "Masqué pour 7 jours"
+ },
+ "doneToast": {
+  "message": "Masqué"
+ },
+ "gone": {
+  "message": "Ce mail a été déplacé ou supprimé. Cliquez sur Actualiser."
+ },
+ "nudgeText": {
+  "message": "Bonjour {name},\n\navez-vous pu regarder mon mail du {date} ?\n\nMerci"
+ },
+ "proTitle": {
+  "message": "Cela fait partie de Pro"
+ },
+ "proText": {
+  "message": "Pro remonte sur un an, prépare plusieurs relances à la fois, permet votre propre texte et exporte la liste. 9 $$ une seule fois, sans abonnement. La boutique s’ouvre dans votre navigateur."
+ },
+ "editTitle": {
+  "message": "Texte de relance"
+ },
+ "editHelp": {
+  "message": "{name} devient le prénom, {date} la date de votre mail, {subject} son objet."
+ },
+ "save": {
+  "message": "Enregistrer"
+ },
+ "cancel": {
+  "message": "Annuler"
+ },
+ "cDays": {
+  "message": "Jours"
+ },
+ "cDate": {
+  "message": "Date"
+ },
+ "cPeople": {
+  "message": "Personnes"
+ },
+ "cSubject": {
+  "message": "Objet"
+ },
+ "cQuestion": {
+  "message": "Question"
+ },
+ "draftsTitle": {
+  "message": "Enregistrer $1 relances en brouillon ?"
+ },
+ "draftsText": {
+  "message": "Des fenêtres vont s’ouvrir et se fermer. Rien n’est envoyé. Vous vérifiez et envoyez chaque brouillon vous-même."
+ },
+ "drafting": {
+  "message": "Brouillon $1 sur $2"
+ },
+ "draftsDone": {
+  "message": "$1 brouillons enregistrés"
+ },
+ "draftsSome": {
+  "message": "$1 brouillons sur $2 enregistrés. Les autres restent sélectionnés."
+ },
+ "haveCode": {
+  "message": "J’ai un code Pro"
+ },
+ "codeTitle": {
+  "message": "Débloquer Pro"
+ },
+ "codeText": {
+  "message": "Collez le code de votre téléchargement. Tout le texte du fichier convient aussi. Perdu ? Le reçu d’itch.io mène au fichier, et itch.io peut renvoyer ce mail."
+ },
+ "unlock": {
+  "message": "Débloquer"
+ },
+ "codeWrong": {
+  "message": "Ce code n’est pas valable. Copiez-le à nouveau depuis le fichier."
+ },
+ "codeOk": {
+  "message": "Pro est débloqué. Merci."
+ },
+ "noSent": {
+  "message": "Aucun mail envoyé trouvé pour $1. Ouvrez une fois son dossier Envoyés pour que Thunderbird le charge, puis cliquez ici sur « Actualiser »."
+ },
+ "openSent": {
+  "message": "Ouvrir le dossier Envoyés"
+ },
+ "onlyQ": {
+  "message": "Seulement avec une question"
+ },
+ "privacy": {
+  "message": "Still Waiting n’a pas de serveur et n’envoie jamais de mail tout seul."
+ }
+}

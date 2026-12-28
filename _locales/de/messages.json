@@ -1,0 +1,224 @@
+{
+ "name": {
+  "message": "Still Waiting"
+ },
+ "description": {
+  "message": "Zeigt, auf welche gesendeten Mails niemand geantwortet hat und wem Sie noch eine Antwort schulden. Auch für bereits vorhandene Mails. Alles bleibt auf Ihrem Rechner."
+ },
+ "open": {
+  "message": "Unbeantwortete Mails anzeigen"
+ },
+ "tabWaiting": {
+  "message": "Warten auf Antwort"
+ },
+ "tabOwed": {
+  "message": "Antwort schuldig"
+ },
+ "olderThan": {
+  "message": "Ohne Antwort seit mind."
+ },
+ "lookBack": {
+  "message": "Zeitraum"
+ },
+ "oneDay": {
+  "message": "1 Tag"
+ },
+ "nDays": {
+  "message": "$1 Tagen"
+ },
+ "d30": {
+  "message": "30 Tage"
+ },
+ "d90": {
+  "message": "90 Tage"
+ },
+ "d365": {
+  "message": "1 Jahr"
+ },
+ "search": {
+  "message": "Name oder Betreff"
+ },
+ "refresh": {
+  "message": "Aktualisieren"
+ },
+ "selectAll": {
+  "message": "Alle auswählen"
+ },
+ "nPicked": {
+  "message": "$1 ausgewählt"
+ },
+ "makeDrafts": {
+  "message": "Erinnerungen als Entwurf speichern"
+ },
+ "exportCsv": {
+  "message": "Liste exportieren (CSV)"
+ },
+ "editText": {
+  "message": "Erinnerungstext ändern"
+ },
+ "reading": {
+  "message": "Lese Kopfzeilen… $1"
+ },
+ "noAccount": {
+  "message": "Richten Sie zuerst ein Mailkonto in Thunderbird ein und klicken Sie dann auf Aktualisieren."
+ },
+ "failed": {
+  "message": "Die Mails konnten nicht gelesen werden: $1. Bitte auf Aktualisieren klicken."
+ },
+ "hintWaiting": {
+  "message": "Gesendete Mails, auf die keine Antwort mit demselben Betreff kam. Abwesenheitsnotizen zählen nicht als Antwort."
+ },
+ "hintOwed": {
+  "message": "Direkt an Sie gerichtete Mails von Personen, denen Sie schon geschrieben haben, noch ohne Ihre Antwort."
+ },
+ "allClear": {
+  "message": "Hier ist nichts offen. Oben lassen sich weniger Tage wählen."
+ },
+ "noMatch": {
+  "message": "Keine offene Mail passt zur Suche."
+ },
+ "olderOne": {
+  "message": "1 weitere offene Mail ist zwischen 30 Tagen und einem Jahr alt. Pro zeigt sie, speichert viele Erinnerungen auf einmal und exportiert die Liste."
+ },
+ "olderMany": {
+  "message": "$1 weitere offene Mails sind zwischen 30 Tagen und einem Jahr alt. Pro zeigt sie, speichert viele Erinnerungen auf einmal und exportiert die Liste."
+ },
+ "getPro": {
+  "message": "Pro holen, einmalig 9 $$"
+ },
+ "showHidden": {
+  "message": "$1 ausgeblendete wieder zeigen"
+ },
+ "noSubject": {
+  "message": "(kein Betreff)"
+ },
+ "day": {
+  "message": "Tag"
+ },
+ "days": {
+  "message": "Tage"
+ },
+ "sentOn": {
+  "message": "$1"
+ },
+ "nTimes": {
+  "message": "$1-mal geschrieben"
+ },
+ "away": {
+  "message": "Abwesenheitsnotiz am $1"
+ },
+ "heard": {
+  "message": "schrieb am $1 zu „$2“"
+ },
+ "wrote": {
+  "message": "Sie schrieben am $1 zu „$2“"
+ },
+ "nudge": {
+  "message": "Erinnern"
+ },
+ "reply": {
+  "message": "Antworten"
+ },
+ "later": {
+  "message": "In 1 Woche"
+ },
+ "laterTip": {
+  "message": "7 Tage ausblenden"
+ },
+ "done": {
+  "message": "Erledigt"
+ },
+ "doneTip": {
+  "message": "Keine Antwort nötig, ausblenden"
+ },
+ "laterToast": {
+  "message": "Für 7 Tage ausgeblendet"
+ },
+ "doneToast": {
+  "message": "Ausgeblendet"
+ },
+ "gone": {
+  "message": "Diese Mail wurde verschoben oder gelöscht. Bitte aktualisieren."
+ },
+ "nudgeText": {
+  "message": "Hallo {name},\n\nkonnten Sie sich meine Mail vom {date} schon ansehen?\n\nVielen Dank"
+ },
+ "proTitle": {
+  "message": "Das gehört zu Pro"
+ },
+ "proText": {
+  "message": "Pro schaut ein ganzes Jahr zurück, speichert viele Erinnerungen auf einmal, erlaubt einen eigenen Text und exportiert die Liste. Einmalig 9 $$, kein Abo. Der Shop öffnet sich im Browser."
+ },
+ "editTitle": {
+  "message": "Erinnerungstext"
+ },
+ "editHelp": {
+  "message": "{name} wird zum Vornamen, {date} zum Datum Ihrer Mail, {subject} zum Betreff."
+ },
+ "save": {
+  "message": "Speichern"
+ },
+ "cancel": {
+  "message": "Abbrechen"
+ },
+ "cDays": {
+  "message": "Tage"
+ },
+ "cDate": {
+  "message": "Datum"
+ },
+ "cPeople": {
+  "message": "Personen"
+ },
+ "cSubject": {
+  "message": "Betreff"
+ },
+ "cQuestion": {
+  "message": "Frage"
+ },
+ "draftsTitle": {
+  "message": "$1 Erinnerungen als Entwurf speichern?"
+ },
+ "draftsText": {
+  "message": "Es öffnen und schließen sich kurz Fenster. Nichts wird gesendet. Sie prüfen und senden jeden Entwurf selbst."
+ },
+ "drafting": {
+  "message": "Speichere Entwurf $1 von $2"
+ },
+ "draftsDone": {
+  "message": "$1 Entwürfe gespeichert"
+ },
+ "draftsSome": {
+  "message": "$1 von $2 Entwürfen gespeichert. Der Rest ist noch ausgewählt."
+ },
+ "haveCode": {
+  "message": "Ich habe einen Pro-Code"
+ },
+ "codeTitle": {
+  "message": "Pro freischalten"
+ },
+ "codeText": {
+  "message": "Fügen Sie den Code aus Ihrem Download ein. Auch der ganze Text der Datei geht. Verloren? Die Quittung von itch.io führt zur Datei, und itch.io kann diese Mail erneut senden."
+ },
+ "unlock": {
+  "message": "Freischalten"
+ },
+ "codeWrong": {
+  "message": "Der Code stimmt nicht. Bitte erneut aus der Datei kopieren."
+ },
+ "codeOk": {
+  "message": "Pro ist freigeschaltet. Vielen Dank."
+ },
+ "noSent": {
+  "message": "Für $1 wurden keine gesendeten Mails gefunden. Öffnen Sie einmal den Ordner „Gesendet“, damit Thunderbird ihn lädt, und klicken Sie hier dann auf „Aktualisieren“."
+ },
+ "openSent": {
+  "message": "Ordner „Gesendet“ öffnen"
+ },
+ "onlyQ": {
+  "message": "Nur Mails mit einer Frage"
+ },
+ "privacy": {
+  "message": "Still Waiting hat keinen Server und sendet nie von selbst Mails."
+ }
+}

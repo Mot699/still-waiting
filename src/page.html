@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="color-scheme" content="light dark"><title>Still Waiting</title>
+<link rel="stylesheet" href="page.css"></head>
+<body>
+<header>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-waiting" aria-controls="list"><span data-t="tabWaiting"></span> <b id="n-waiting"></b></button>
+    <button role="tab" id="tab-owed" aria-controls="list"><span data-t="tabOwed"></span> <b id="n-owed"></b></button>
+  </div>
+  <div class="tools">
+    <label><span data-t="olderThan"></span> <select id="days"></select></label>
+    <label><span data-t="lookBack"></span> <select id="range"></select></label>
+    <label><input type="checkbox" id="onlyq"> <span data-t="onlyQ"></span></label>
+    <input id="search" type="search" data-p="search">
+    <button id="refresh" data-t="refresh"></button>
+  </div>
+</header>
+<p id="hint"></p>
+<section id="nosent" hidden></section>
+<div id="bar" hidden>
+  <label><input type="checkbox" id="all"> <span id="picked"></span></label>
+  <button id="drafts" class="primary" data-t="makeDrafts"></button>
+  <button id="csv" data-t="exportCsv"></button>
+  <button id="edit" data-t="editText"></button>
+</div>
+<main id="list" role="tabpanel" aria-live="polite"></main>
+<aside id="more" hidden></aside>
+<footer><span data-t="privacy"></span> <button id="unhide" class="link" hidden></button> <button id="unlock" class="link" data-t="haveCode"></button></footer>
+<dialog id="dlg"><form method="dialog"><h2></h2><p></p><div class="body"></div><menu><button value="cancel" data-t="cancel"></button><button value="ok" class="primary"></button></menu></form></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="page.js"></script>
+</body></html>
