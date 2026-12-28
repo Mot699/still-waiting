@@ -17,6 +17,7 @@ jobs:
     env:
       BASE: https://archive.mozilla.org/pub/thunderbird/releases/${{ matrix.version }}
       V: ${{ matrix.version }}
+      DIAG_DIR: diag
       STILL_WAITING_CODE: ${{ secrets.STILL_WAITING_CODE }}
     steps:
       - uses: actions/checkout@v4
@@ -36,3 +37,9 @@ jobs:
           hdiutil attach -nobrowse -mountpoint /tmp/tbmnt tb.dmg > /dev/null
           cp -R /tmp/tbmnt/Thunderbird.app /tmp/
           python test/app.py /tmp/Thunderbird.app/Contents/MacOS/thunderbird build/addon.xpi
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diag-${{ matrix.os }}-${{ matrix.version }}
+          path: diag
+          if-no-files-found: ignore

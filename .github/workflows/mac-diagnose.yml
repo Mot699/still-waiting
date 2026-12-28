@@ -1,4 +1,4 @@
-name: Find out why the Mac run stops
+name: Control, Thunderbird on a Mac without the add-on
 on: workflow_dispatch
 permissions:
   contents: read
@@ -9,9 +9,7 @@ jobs:
       matrix:
         include:
           - {os: macos-latest, version: 153.9.0esr, headless: "0"}
-          - {os: macos-latest, version: 153.9.0esr, headless: "1"}
-          - {os: macos-14, version: "162.0", headless: "0"}
-          - {os: macos-14, version: "162.0", headless: "1"}
+          - {os: macos-15, version: "162.0", headless: "0"}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 15
     env:
@@ -19,7 +17,7 @@ jobs:
       V: ${{ matrix.version }}
       HEADLESS: ${{ matrix.headless }}
       DIAG_DIR: diag
-      STILL_WAITING_CODE: ${{ secrets.STILL_WAITING_CODE }}
+      CONTROL: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

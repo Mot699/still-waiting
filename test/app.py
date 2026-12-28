@@ -11,7 +11,8 @@ ME, JONAS, PRIYA = "mara@studio.example", "jonas@weberbau.example", "priya@examp
 profile = tempfile.mkdtemp(prefix="still-waiting-")
 mail = os.path.join(profile, "Mail", "studio")
 os.makedirs(mail); os.makedirs(os.path.join(profile, "Mail", "Local Folders")); os.makedirs(os.path.join(profile, "extensions"))
-shutil.copy(XPI, os.path.join(profile, "extensions", "still-waiting@sparkfarm.xpi"))
+if os.environ.get("CONTROL") != "1":
+    shutil.copy(XPI, os.path.join(profile, "extensions", "still-waiting@sparkfarm.xpi"))
 
 
 def box(name, mails):
@@ -38,9 +39,14 @@ prefs = {
     i + "fcc_folder": "mailbox://mara@127.0.0.1/Sent", i + "draft_folder": "mailbox://mara@127.0.0.1/Drafts",
     "mail.smtpservers": "smtp1", "mail.smtpserver.smtp1.hostname": "127.0.0.1", "mail.smtpserver.smtp1.port": 2525,
     "extensions.autoDisableScopes": 0, "extensions.enabledScopes": 15, "xpinstall.signatures.required": False,
-    "mail.shell.checkDefaultClient": False, "mail.provider.suppress_dialog_on_startup": True, "app.update.enabled": False,
+    "mail.shell.checkDefaultClient": False, "mail.spotlight.firstRunDone": True, "mail.provider.suppress_dialog_on_startup": True, "app.update.enabled": False,
     "datareporting.policy.dataSubmissionEnabled": False, "mail.rights.version": 1, "mailnews.start_page_override.mstone": "ignore",
 }
+CONTROL = os.environ.get("CONTROL") == "1"
+if not CONTROL:
+    # On a Mac, Thunderbird reads the system address book and macOS asks the person for access.
+    # Nobody can answer on a test machine. -1 is how Thunderbird itself marks an address book as removed.
+    prefs["ldap_2.servers.osx.dirType"] = -1
 lit = lambda v: str(v).lower() if isinstance(v, bool) else str(v) if isinstance(v, int) else '"' + v + '"'
 with open(os.path.join(profile, "user.js"), "w") as f:
     f.writelines(f'user_pref("{k}", {lit(v)});\n' for k, v in prefs.items())
@@ -118,6 +124,16 @@ proc, app = start()
 print(chrome("return Services.appinfo.OS+' '+Services.appinfo.version"), flush=True)
 print("tabs", chrome("return [...document.querySelectorAll('browser')].map(b=>b.currentURI?.spec+' '+b.remoteType+' '+b.docShellIsActive)"), "windows", chrome("return [...Services.wm.getEnumerator(null)].map(w=>w.location.href)"), flush=True)
 chrome(FOLDERS + "const w=Services.wm.getMostRecentWindow('mail:3pane');for(const f of all) try{f.updateFolder(w.msgWindow)}catch(e){}"); time.sleep(6)
+if CONTROL:
+    # The same Thunderbird without the add-on: does it stop as well?
+    try:
+        chrome("const w=Services.wm.getMostRecentWindow('mail:3pane');" + FOLDERS + "w.document.getElementById('tabmail').currentAbout3Pane.displayFolder(all.find(f=>f.name=='Inbox').URI)"); time.sleep(20)
+        print("control: Thunderbird without the add-on still answers", chrome("return document.title"), flush=True)
+    except Exception as e:
+        diagnose("control " + type(e).__name__)
+        print("control: Thunderbird without the add-on stopped too", flush=True)
+    proc.kill()
+    sys.exit(0)
 check("page opens after install", page("return document.title"), "Still Waiting")
 page("document.getElementById('refresh').click()"); time.sleep(5)
 check("one mail waits for an answer", page(count), "1")
