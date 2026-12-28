@@ -4,7 +4,7 @@
   "description": "__MSG_description__",
   "version": "1.0.0",
   "author": "sparkfarm",
-  "homepage_url": "https://sparkfarm.itch.io/still-waiting",
+  "homepage_url": "https://mot699.github.io/still-waiting/",
   "default_locale": "en",
   "icons": { "16": "icons/icon.svg", "32": "icons/icon.svg", "64": "icons/icon.svg" },
   "browser_specific_settings": { "gecko": { "id": "still-waiting@sparkfarm", "strict_min_version": "128.0" } },

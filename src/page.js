@@ -1,7 +1,7 @@
 import { analyse, toCsv, codeMatches, accountsWithoutSent } from "./core.js";
 import { myAccounts, openSent, readHeaders, questionIn, openMail, draftReply, saveAsDraft } from "./mail.js";
 const HASH = "8ae6da844c65fbb5a25a875d185d383db469c192230f6f992ca59965fc532e49";
-const SHOP = "https://sparkfarm.itch.io/still-waiting";
+const SHOP = "https://mot699.github.io/still-waiting/#pro";
 const DAY = 86400000, FREE_DAYS = 30, MAX_DRAFTS = 25;
 const $ = id => document.getElementById(id);
 const t = (k, ...a) => messenger.i18n.getMessage(k, a.map(String)) || k;

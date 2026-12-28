@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Still Waiting: find the mails nobody answered, in Thunderbird</title>
+<meta name="description" content="A Thunderbird add-on that lists which of your sent mails nobody answered, and whose mail you forgot to answer.">
+<meta property="og:title" content="Still Waiting, for Thunderbird">
+<meta property="og:description" content="See which of your sent mails nobody answered.">
+<meta property="og:image" content="https://mot699.github.io/still-waiting/images/1-waiting.png">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<style>
+:root { color-scheme: light dark; --bg: light-dark(#fff, #1c1f24); --soft: light-dark(#f3f5f7, #262a31); --line: light-dark(#dfe3e8, #383e47); --ink: light-dark(#1d2329, #e8eaed); --dim: light-dark(#5d6873, #a3adb8); --accent: light-dark(#23607d, #7fc0de); --on: light-dark(#fff, #10202a); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, sans-serif; }
+main, footer { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+h1 { font-size: 40px; line-height: 1.15; margin: 48px 0 10px; }
+h2 { font-size: 25px; line-height: 1.25; margin: 52px 0 10px; }
+.lead { font-size: 21px; color: var(--dim); margin: 0 0 24px; }
+img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; margin: 24px 0; }
+a { color: var(--accent); }
+.button { display: inline-block; padding: 11px 22px; background: var(--accent); color: var(--on); text-decoration: none; border-radius: 6px; font-weight: 600; }
+table { border-collapse: collapse; width: 100%; }
+td, th { text-align: left; padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+td + td, th + th { white-space: nowrap; }
+.status { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 12px 18px; }
+footer { color: var(--dim); font-size: 15px; margin-top: 52px; padding-bottom: 48px; }
+@media (max-width: 560px) { h1 { font-size: 32px; } .lead { font-size: 19px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Still Waiting</h1>
+<p class="lead">See which of your sent mails nobody answered, and who is still waiting for you.</p>
+<p>You sent an offer two weeks ago. Did they ever reply? This add-on for the Thunderbird mail program looks through the mail you already have and lists every conversation that ended with you. One click opens a reminder. You check it and send it.</p>
+<img src="images/1-waiting.png" alt="A list of four unanswered mails with the days since each was sent and the question it asked" width="1260" height="900">
+<!--get-->
+<p class="status">The free add-on is on its way to the Thunderbird add-on directory. Until it is listed there, the code is on <a href="https://github.com/Mot699/still-waiting">GitHub</a>.</p>
+<!--/get-->
+
+<h2 id="pro">Still Waiting Pro</h2>
+<p>Pro is <strong>$9, paid once</strong>. There is no subscription. Install the free add-on first and check that it finds mails you care about.</p>
+<table>
+<tr><th></th><th>Free</th><th>Pro, $9</th></tr>
+<tr><td>Both lists, with the question you asked</td><td>30 days</td><td>1 year</td></tr>
+<tr><td>Open a reminder for one mail</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Hide a mail for a week, or for good</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Save reminders for many mails at once, as drafts</td><td></td><td>Yes</td></tr>
+<tr><td>Write your own reminder text</td><td></td><td>Yes</td></tr>
+<tr><td>Export the list as CSV</td><td></td><td>Yes</td></tr>
+</table>
+<!--buy-->
+<p class="status"><strong>Pro is not on sale yet.</strong></p>
+<!--/buy-->
+<p>You get a small text file with an unlock code. In the add-on, press “I have a Pro code” and paste it. The code is checked without the internet, works on all your computers and does not expire.</p>
+<img src="images/3-reminder.png" alt="A reminder opened in Thunderbird with the original mail quoted below it" width="1260" height="900">
+
+<h2>Good to know</h2>
+<p>You need Thunderbird 128 or newer. It was tested on Windows, Mac and Linux with Thunderbird 153 and 162. It sees the folders Thunderbird has loaded, so open your Sent folder once if a list is empty. It matches answers by subject and sender. If someone answers under a new subject, the mail stays listed with a note. It never sends mail by itself.</p>
+
+<h2 id="lost">Lost your code?</h2>
+<!--lost-->
+<p>Pro is not on sale yet, so there is no code to find.</p>
+<!--/lost-->
+<p>If the code is refused, copy it again to the last letter, or paste the whole file.</p>
+
+<h2 id="terms">Terms</h2>
+<p>One purchase is for one person, on all of that person's computers, at home and at work. Please do not share the code. The software comes as it is, without a warranty. If it does not work for you, ask for your money back within 14 days. Your legal rights as a buyer stay as they are.</p>
+
+<h2 id="privacy">Privacy</h2>
+<p>The add-on makes no network requests of its own and collects nothing. Your mail stays in Thunderbird. It stores its settings, the mails you hid, your reminder text and whether Pro is unlocked on your computer. This page sets no cookies and has no trackers. GitHub hosts it and may log visits. Payments are handled by the shop, which has its own privacy policy. We see your email address and country with an order, and use them only to help you with it.</p>
+
+<h2 id="contact">Contact</h2>
+<!--contact-->
+<p>Open an issue on <a href="https://github.com/Mot699/still-waiting/issues">GitHub</a>. Please leave out private mail and codes.</p>
+<!--/contact-->
+</main>
+<footer>
+<p>Still Waiting is made by Spark Farm. It is not made by or connected with the Thunderbird project. The code and this text were written with an AI assistant.</p>
+</footer>
+</body>
+</html>
